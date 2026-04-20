@@ -1,0 +1,23 @@
+{
+  "development":{
+    "username": "root",
+    "password": "Macbook@1630",
+    "database": "nodesequelize",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": null,
+    "database": "nodesequelize_test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": null,
+    "database": "nodesequelize_production",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
